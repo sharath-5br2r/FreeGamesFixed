@@ -52,7 +52,7 @@ jobs:
       - uses: geode-sdk/build-geode-mod/combine@main
         id: build
 
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v7
         with:
           name: MoreGames Build Output
           path: ${{ steps.build.outputs.build-output }}
